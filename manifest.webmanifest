@@ -1,16 +1,22 @@
 {
   "name": "DailyLeng",
   "short_name": "DailyLeng",
-  "description": "Aprende idiomas cada día: francés, ruso, inglés, alemán, italiano y portugués.",
+  "description": "Un idioma en tres minutos al día: francés, ruso, inglés, alemán, italiano y portugués.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f6fa",
   "theme_color": "#f5f6fa",
+  "categories": ["education"],
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Sesión de hoy", "short_name": "Hoy", "url": "./?ir=hoy", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Repaso intensivo", "short_name": "Repaso", "url": "./?ir=repaso", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Test", "url": "./?ir=test", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }

@@ -1,14 +1,13 @@
-DailyLeng v28.1 · paquete para alojar en tu GitHub Pages (o cualquier web con HTTPS)
+DailyLeng v30 · paquete para GitHub Pages
 
-Qué subir: TODO el contenido de esta carpeta, respetando la carpeta data/:
-  index.html, sw.js, manifest.webmanifest, los seis icon-*.png, data/ (los seis .js)
+QUÉ SUBIR
+Todo el contenido de esta carpeta, con las subcarpetas data/, voz/ y servidor/.
+Si ya tienes la v29: sustituye todo. voz/ no ha cambiado, no hace falta volver a subirla.
 
-Al actualizar desde la v27 o la v28: sustituye todo (index.html, sw.js, manifest, iconos y data/).
-La v28.1 trae el icono nuevo. En iPhone, para ver el icono nuevo en la pantalla de inicio hay que
-borrar el acceso directo y volver a añadirlo (iOS guarda el icono al instalar).
+DESPUÉS DE SUBIRLO
+Abre la app instalada. A los pocos segundos aparece abajo «Hay una versión nueva · Actualizar».
+Tu racha, tus favoritas y tus estadísticas se conservan.
 
-Tras subirlo, abre la app instalada: a los pocos segundos (o al volver a ella) aparecerá abajo
-«Hay una versión nueva de DailyLeng · Actualizar». Pulsa Actualizar.
-
-Tu progreso no se borra: está guardado en el navegador del dispositivo. Para copiarlo o pasarlo
-a otro dispositivo, abre Ajustes (el engranaje de arriba) → Copia de seguridad.
+AVISOS EN IPHONE Y SINCRONIZACIÓN POR CÓDIGO (opcional)
+Hace falta un servidor gratuito. Los pasos están en servidor/LEEME.md.
+Sin servidor, en Android y en ordenador también hay avisos, pero a la hora que decida el navegador.

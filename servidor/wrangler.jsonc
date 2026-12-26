@@ -1,0 +1,16 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "dailyleng-avisos",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  // cada 5 minutos mira a quién le toca el aviso
+  "triggers": { "crons": ["*/5 * * * *"] },
+  // base de datos gratuita: Cloudflare la crea sola al desplegar
+  "d1_databases": [{ "binding": "DB", "database_name": "dailyleng" }],
+  "vars": {
+    // direcciones de la app que pueden usar este servidor, separadas por espacios
+    "ORIGEN": "https://aalyansamuel.github.io",
+    // Apple y Google piden un contacto: vale la dirección de la web
+    "CONTACTO": "https://aalyansamuel.github.io/dailyleng/"
+  }
+}

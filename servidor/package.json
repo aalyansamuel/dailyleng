@@ -1,0 +1,9 @@
+{
+  "name": "dailyleng-avisos",
+  "version": "30.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.45.0" },
+  "cloudflare": { "bindings": { "DB": { "description": "Base de datos de DailyLeng. Déjalo como está: se crea sola." }, "ORIGEN": { "description": "Dirección de tu web de GitHub Pages, sin barra final." }, "CONTACTO": { "description": "Dirección de contacto para Apple y Google." } } }
+}
